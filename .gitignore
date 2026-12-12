@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep secrets out of git)
+.env
+EXPRESS/.env
+vite-project/.env
+
+# Build outputs
+dist/
+vite-project/dist/
+
+# Editor & OS files
+.vscode/
+.DS_Store
+*.log
